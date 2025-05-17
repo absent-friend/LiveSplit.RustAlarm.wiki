@@ -5,7 +5,7 @@ The sections within the settings tab are organized top to bottom from most to le
 ## Segments
 ![segment-settings](https://github.com/user-attachments/assets/a19cd622-2941-490e-9812-8173f4c6daee)
 
-The idea of this component is to warn you when a segment might be getting rusty. It does this by tracking streaks of "failures" — meaning resets, or splits that lose more than a specified amount of time. The grid at the start of the Segments section lets you define what "rusty" is for each segment in the run. Here's the breakdown for each column:
+The idea of this component is to warn you when a segment might be getting rusty. It tracks "failure" streaks — meaning resets, or splits that lose more than a specified amount of time. The grid at the start of the Segments section lets you define what "rusty" is for each segment in the run. Here's the breakdown for each column:
 
 | Column | Description | Constraints |
 | :----- | :---------- | :---------- |
