@@ -7,7 +7,7 @@ The sections within the settings tab are organized top to bottom from most to le
 
 The idea of this component is to warn you when a segment might be getting rusty. It tracks streaks of failures — meaning resets, or splits that lose more than a specified amount of time. The grid at the start of the Segments section lets you define what "rusty" is for each segment. Here's the breakdown for each column:
 
-| Column Name | Description | Constraints |
+| Column Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Constraints |
 | :----- | :---------- | :---------- |
 | `Segment` | The name of the segment. | N/A |
 | `Fail %` | The likelihood of a failure in this segment. When you fill this column, it will populate the next two columns with suggested values. | Blank, or a number greater than 0 and less than 100 |
