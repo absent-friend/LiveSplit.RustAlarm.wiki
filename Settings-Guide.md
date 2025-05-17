@@ -12,7 +12,7 @@ The idea of this component is to warn you when a segment might be getting rusty.
 | `Segment` | The name of the segment. | N/A |
 | `Fail %` | The likelihood of a failure in this segment. When you fill this column out, it will populate the next two columns with suggested values. | Blank, or a number greater than 0 and less than 100 |
 | `Warning #` | The number of back-to-back failures before this segment reaches the `Warning` level. When a failure streak crosses this threshold, the segment will be flagged in the "Rusty Segments" area. You should focus a little harder on this segment when it reaches this level. | Whole number greater than or equal to 1 |
-| `Danger #` | The number of back-to-back failures before this segment raches the `Danger` level. At this point, you should probably stop and practice the segment until you feel confident. | Whole number greater than `Warning #` |
+| `Danger #` | The number of back-to-back failures before this segment reaches the `Danger` level. At this point, you should probably stop and practice the segment until you feel confident. | Whole number greater than `Warning #` |
 | `Max Time Loss` | The maximum amount of time that you're willing to lose to your best segment. If you fill this column, splits that lose more than the specified amount will be counted as failures. Leaving it blank means that only resets count as failures. | Blank, or a time value |
 
 The `Fail %` column is optional, but I recommend filling it out — it will tailor the initial values for `Warning #` and `Danger #` to the difficulty of the segment. If you don't like the suggested values, you can tweak them manually afterwards.
