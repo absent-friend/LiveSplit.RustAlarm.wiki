@@ -1,1 +1,1 @@
-WIP
+[[Settings Guide|Settings Guide]]: Overview of the component's settings, along with some recommendations for usage.
