@@ -1,4 +1,4 @@
-This page will guide you through the configuration of Rust Alarm. If you have questions about anything, feel free to open an issue on GitHub or shoot me a message on Discord. Username: `absentfriend.` (period included!)
+This page will guide you through the configuration of Rust Alarm. If you have questions about anything, feel free to open an issue on GitHub or shoot me a message on Discord @ `absentfriend.` (period included!)
 
 The sections within the settings tab are organized top to bottom from most to least important. We'll proceed in that order, starting with the Segments section.
 
