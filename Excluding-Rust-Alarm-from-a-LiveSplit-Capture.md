@@ -5,7 +5,7 @@ Rust Alarm takes up a variable amount of space in your LiveSplit window. This ca
 This is what I do, and in my mind it's the least hacky, most general solution. However, it requires the [Advanced Masks OBS plugin](https://obsproject.com/forum/resources/advanced-masks.1856/). If don't want to install a plugin (or you're not using OBS), skip ahead to the next sections.
 
 Advanced Masks includes a "Shape" mask type that you can use to show a fixed portion of the LiveSplit window. Here are the steps:
-1. Add Rust Alarm to your layout. You should put it at the bottom of the window, below all of your other components.
+1. Add Rust Alarm to your layout. You should put it at the end of the list, after all of your other components.
 > [!TIP]
 > If you want to make the next steps a little easier, you can give Rust Alarm a different background color than the rest of your splits. Then you'll know exactly where to cut off the window.
 2. Take a screenshot of your LiveSplit window and save it to a file.
