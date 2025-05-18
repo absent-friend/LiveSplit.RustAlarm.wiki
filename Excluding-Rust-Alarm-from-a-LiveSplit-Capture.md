@@ -11,7 +11,7 @@ Advanced Masks includes a "Shape" mask type that you can use to show a fixed por
 2. Take a screenshot of your LiveSplit window and save it to a file.
 > [!TIP]
 > On Windows, you can use `Win+Shift+S`, select the "Window Snip" option, and then click on the LiveSplit window.
-3. Open the screenshot in an image editor like Photoshop, GIMP, or MS Paint.
+3. Open the screenshot in an image editor like Photoshop, GIMP, or Paint.
 4. Select the area of LiveSplit that you want to display. Take note of the width and height of the selection (in pixels).
 5. In OBS, add an Advanced Mask effect filter to your LiveSplit source:
 
