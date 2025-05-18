@@ -31,6 +31,8 @@ This option works well if your recording layout has a simple background, like a 
 
 If your background is an image, you'll have to make a copy of the portion of the image that your LiveSplit window sits on top of, crop it to the part that you want to cover, and then put that copy on top. It may be difficult to match these up correctly, depending on how the background image is fit into the layout.
 
+You can also just cover it without trying to make it blend in, if that's easier.
+
 ## Put LiveSplit at the edge of the recording layout
 
 This limits your layout possibilities a bit, so I recommend trying the other options first. If everything else doesn't work, you can put your LiveSplit source at the edge of the layout and have the part that you want to hide sit past the edge.
