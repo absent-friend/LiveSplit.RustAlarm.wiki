@@ -11,7 +11,7 @@ The purpose of this component is to warn you when a segment might be getting rus
 
 The grid at the top of the Segments section lets you specify how many failures you need to reach these levels, as well as (optionally) the amount of time you need to lose for a split to be deemed a failure.
 
-| Column Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Constraints |
+| Column Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Constraints |
 | :----- | :---------- | :---------- |
 | `Segment` | The name of the segment. | N/A |
 | `Fail %` | The likelihood of a failure in this segment. When you fill this column, it will populate the next two columns with suggested values. | `number > 0 and < 100`, or blank |
