@@ -32,6 +32,8 @@ When a segment is flagged as rusty, a colored box is shown next to the segment n
 
 ![rust-color-transition](https://github.com/user-attachments/assets/f7cfce85-3407-409e-bfeb-90ab9f27c790)
 
+You can customize these colors here. This is mainly useful when the default colors are hard to see against the background color.
+
 ## Heading
 ![image](https://github.com/user-attachments/assets/a7f7b372-72f8-4384-911e-90456e4cf8c3)
 
