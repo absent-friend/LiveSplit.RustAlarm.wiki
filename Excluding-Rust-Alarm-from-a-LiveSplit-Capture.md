@@ -6,9 +6,11 @@ This is what I do, and in my mind it's the least hacky, most general solution. H
 
 Advanced Masks includes a "Shape" mask type that you can use to show a fixed portion of the LiveSplit window. Here are the steps:
 * Add Rust Alarm to your layout. You should put it at the bottom of the window, below all of your other components.
-  * If you want to make the next steps a little easier, you can give Rust Alarm a different background color than the rest of your splits. Then you'll know exactly where to cut off the window.
+> [!TIP]
+> If you want to make the next steps a little easier, you can give Rust Alarm a different background color than the rest of your splits. Then you'll know exactly where to cut off the window.
 * Take a screenshot of your LiveSplit window and save it to a file.
-  * On Windows, you can use `Win+Shift+S`, select the "Window Snip" option, and then click on the LiveSplit window.
+> [!TIP]
+> On Windows, you can use `Win+Shift+S`, select the "Window Snip" option, and then click on the LiveSplit window.
 * Open the screenshot in an image editor like Photoshop, GIMP, or MS Paint.
 * Select the area of LiveSplit that you want to display. Take note of the width and height of the selection (in pixels).
 * In OBS, add an Advanced Mask effect filter to your LiveSplit source:
