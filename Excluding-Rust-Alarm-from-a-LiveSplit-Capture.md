@@ -12,7 +12,7 @@ Advanced Masks includes a "Shape" mask type that you can use to show a fixed por
 > [!TIP]
 > On Windows, you can use `Win+Shift+S`, select the "Window Snip" option, and then click on the LiveSplit window.
 3. Open the screenshot in an image editor like Photoshop, GIMP, or Paint.
-4. Select the area of LiveSplit that you want to display. Take note of the width and height of the selection (in pixels).
+4. Select the area of LiveSplit that you want to display. Take note of the width and height of the selection in pixels.
 5. In OBS, add an Advanced Mask effect filter to your LiveSplit source:
 
 ![image](https://github.com/user-attachments/assets/05549ab8-6e5e-4b85-8091-94316a262349)
@@ -23,7 +23,7 @@ Advanced Masks includes a "Shape" mask type that you can use to show a fixed por
 
 ![image](https://github.com/user-attachments/assets/bcc6c75e-a0c7-404f-8c03-d5ff126fbe2f)
 
-At this point, you should no longer see Rust Alarm in the capture. If you add more components that you don't want to display, you can put them at the bottom beneath Rust Alarm (or above it, so long as it's below the last component that you want to show). You shouldn't have to touch the mask again unless you change the part of the layout that you want to be visible.
+At this point, you should no longer see Rust Alarm in the capture. If you add more components that you don't want to display, you can put them after Rust Alarm. You shouldn't have to touch the mask again unless you change the part of the layout that you want to be visible.
 
 ## Hide it with another source
 
