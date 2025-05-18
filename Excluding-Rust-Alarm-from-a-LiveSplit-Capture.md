@@ -1,4 +1,4 @@
-Rust Alarm takes up a variable amount of vertical space on your LiveSplit window. This can be a problem for recording layouts, where it's preferable to have fixed areas for each element of the recording. While it's unlikely that you'll have more than a couple flagged segments at any given time, you might not want to leave extra room in your layout for it. Here are some suggestions for capturing LiveSplit with Rust Alarm in the picture.
+Rust Alarm takes up a variable amount of space in your LiveSplit window. This can be a problem for recording layouts, where it's preferable to have fixed areas for each element of the recording. While it's unlikely that you'll have more than a couple flagged segments at any given time, you might not want to leave extra room for it. Here are some suggestions for capturing LiveSplit and excluding Rust Alarm from the picture.
 
 ## Advanced Mask (requires an OBS plugin)
 
@@ -27,10 +27,10 @@ At this point, you should no longer see Rust Alarm in the capture. If you add mo
 
 ## Hide it with another source
 
-This option works well if your recording layout has a simple background, like a flat color. Just put LiveSplit on top of your main background, and then add another color source and use it to cover the portion of the window that you want to hide.
+This option works well if your recording layout has a simple background, like a flat color. Just put LiveSplit on top of your main background, and then add another color source and use it to cover the portion of LiveSplit that you want to hide.
 
 If your background is an image, you'll have to make a copy of the portion of the image that your LiveSplit window sits on top of, crop it to the part that you want to cover, and then put that copy on top. It may be difficult to match these up correctly, depending on how the background image is fit into the layout.
 
-## Put LiveSplit at the very bottom of the recording layout
+## Put LiveSplit at the edge of the recording layout
 
-This limits your layout possibilities a bit, so I recommend trying the other options first. If everything else doesn't work, you can put your LiveSplit source at the bottom of the layout and have the part that you want to hide sit past the bottom edge.
+This limits your layout possibilities a bit, so I recommend trying the other options first. If everything else doesn't work, you can put your LiveSplit source at the edge of the layout and have the part that you want to hide sit past the edge.
