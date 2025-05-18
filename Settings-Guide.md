@@ -21,7 +21,7 @@ The grid at the top of the Segments section lets you specify how many failures y
 
 The `Fail %` column is optional, but I recommend filling it out — it will tailor the initial values for `Warning #` and `Danger #` to the difficulty of the segment. If you don't like the suggested values, you can tweak them manually afterwards.
 
-You can estimate the failure rate by practicing each segment a number of times and counting the number of failed attempts. For example: If you fail the segment 15 times in 50 attempts, use 30 as your `Fail %`, since 15 / 50 = 0.3 (30%).
+You can estimate the likelihood of failure by practicing each segment a number of times and counting the number of failed attempts. For example: If you fail the segment 15 times in 50 attempts, use 30 as your `Fail %`, since 15 / 50 = 0.3 (30%).
 
 Below the grid are controls that you can use to override the font and text color for segments in the Rusty Segments area. Tick the checkboxes to enable these overrides.
 
