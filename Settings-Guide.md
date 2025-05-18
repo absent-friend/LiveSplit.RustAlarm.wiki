@@ -5,7 +5,7 @@ The sections within the settings tab are organized top to bottom from most to le
 ## Segments
 ![segment-settings](https://github.com/user-attachments/assets/5683b2a2-84bf-42e0-9f3b-dab3c9bc3466)
 
-The idea of this component is to warn you when a segment might be getting rusty. It tracks streaks of failures — meaning resets, or splits that lose more than a specified amount of time. There are two "levels" of rust:
+The purpose of this component is to warn you when a segment might be getting rusty. It tracks streaks of failures — meaning resets, or splits that lose more than a specified amount of time. There are two "levels" of rust:
 * `Warning`: You should focus harder on this segment during your next few attempts.
 * `Danger`: You should stop and practice this segment until you're feeling confident.
 
